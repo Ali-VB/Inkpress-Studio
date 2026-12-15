@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --paper-canvas: #FAF8F5;
+  --paper-sheet: #FFFFFF;
+  --ink-primary: #141413;
+  --ink-muted: #5C5B57;
+  --ink-hairline: rgba(20, 20, 19, 0.11);
+  --accent-vermilion: #D9381E;
+}
+
+@layer base {
+  html {
+    background-color: var(--paper-canvas);
+    color: var(--ink-primary);
+    font-family: 'Plus Jakarta Sans', 'Vazirmatn', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  [dir="rtl"] {
+    font-family: 'Vazirmatn', 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Bricolage Grotesque', 'Vazirmatn', system-ui, sans-serif;
+  }
+
+  [dir="rtl"] h1,
+  [dir="rtl"] h2,
+  [dir="rtl"] h3,
+  [dir="rtl"] .font-display {
+    font-family: 'Vazirmatn', 'Bricolage Grotesque', system-ui, sans-serif;
+  }
+}
+
+.comic-font-en {
+  font-family: 'Plus Jakarta Sans', 'Bricolage Grotesque', system-ui, sans-serif;
+}
+
+.comic-font-fa {
+  font-family: 'Vazirmatn', system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

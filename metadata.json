@@ -1,0 +1,6 @@
+{
+  "name": "Inkpress Comic Studio",
+  "description": "Create bilingual English and Persian comics with AI story writing, prompt-based tone editing, speech bubbles, captions, and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
